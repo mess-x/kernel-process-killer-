@@ -26,6 +26,20 @@ The user-mode application connects to the driver, accepts a process ID (PID), an
 - Process lookup and kernel object handling
 
 
+## Checksums
+
+SHA-256 hashes of the released binaries
+
+**Kernel Mode Driver (.sys)**
+```text
+455a798c1e4aab76424d5506cdeaf5b0f1af837424e2784b1a3a6687a4246e19
+```
+
+**User Mode Client (.exe)**
+```text
+3a9179b241ef2eb28ae4fd0b8085d133452333f2739876463a89d67e948c8ce1
+```
+
 
 **Tested on a local virtual machine**
 
