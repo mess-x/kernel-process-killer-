@@ -25,10 +25,8 @@ The user-mode application connects to the driver, accepts a process ID (PID), an
 - IOCTL communication
 - Process lookup and kernel object handling
 
-## Purpose
 
-I built this project to get practical experience with Windows kernel development and understand how user-mode applications interact with kernel-mode drivers
 
-Currently tested in a virtual machine for learning purposes
+**Tested on a local virtual machine**
 
 <img width="973" height="456" alt="image" src="https://github.com/user-attachments/assets/3e1f802a-5878-45b6-900a-6ad8d32c57a4" />
